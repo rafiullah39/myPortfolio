@@ -1,33 +1,30 @@
 // =========================================================
 // SCROLLSPY NAV — sliding pill highlight + active section tracking
+// (single nav group now, living only in the sticky header)
 // =========================================================
-const headerNav = document.getElementById('pillNav');
-const allNavGroups = document.querySelectorAll('.pill-nav');
+const pillNav = document.getElementById('pillNav');
+const pillLinks = pillNav.querySelectorAll('.pill-link');
+const pillHighlight = document.getElementById('pillHighlight');
 const sections = ['profile', 'projects', 'contact'].map(id => document.getElementById(id));
 
 function setActiveNav(sectionId) {
-  allNavGroups.forEach(group => {
-    const links = group.querySelectorAll('.pill-link');
-    const highlight = group.querySelector('.pill-highlight');
-    let activeLink = null;
+  let activeLink = null;
 
-    links.forEach(link => {
-      const isActive = link.dataset.section === sectionId;
-      link.classList.toggle('active', isActive);
-      if (isActive) activeLink = link;
-    });
-
-    if (activeLink && highlight) {
-      const linkRect = activeLink.getBoundingClientRect();
-      const groupRect = group.getBoundingClientRect();
-      highlight.style.width = `${linkRect.width}px`;
-      highlight.style.transform = `translateX(${linkRect.left - groupRect.left - 5}px)`;
-      highlight.style.left = '5px';
-    }
+  pillLinks.forEach(link => {
+    const isActive = link.dataset.section === sectionId;
+    link.classList.toggle('active', isActive);
+    if (isActive) activeLink = link;
   });
+
+  if (activeLink && pillHighlight) {
+    const linkRect = activeLink.getBoundingClientRect();
+    const groupRect = pillNav.getBoundingClientRect();
+    pillHighlight.style.width = `${linkRect.width}px`;
+    pillHighlight.style.transform = `translateX(${linkRect.left - groupRect.left - 5}px)`;
+    pillHighlight.style.left = '5px';
+  }
 }
 
-// figure out which section is currently in view
 function updateActiveSection() {
   const scrollPos = window.scrollY + 140;
   let current = 'profile';
@@ -43,7 +40,7 @@ window.addEventListener('scroll', updateActiveSection, { passive: true });
 window.addEventListener('resize', updateActiveSection);
 window.addEventListener('load', updateActiveSection);
 
-// run immediately too — without this, the highlight pill sits in its default
+// run immediately — without this, the highlight pill sits in its default
 // CSS position while the hardcoded "active" link (dark text) may be a
 // different one, making that link's text briefly invisible (dark-on-dark)
 updateActiveSection();
@@ -105,16 +102,18 @@ if (tiltWrap && tiltCard && window.matchMedia('(hover: hover)').matches) {
   });
 }
 
-// subtle parallax on the background glow blobs, following the cursor
-const glow1 = document.querySelector('.bg-glow--1');
-const glow2 = document.querySelector('.bg-glow--2');
+// subtle parallax on the mesh blobs, following the cursor
+const meshBlobs = document.querySelectorAll('.mesh-blob');
 
-if (window.matchMedia('(hover: hover)').matches) {
+if (window.matchMedia('(hover: hover)').matches && meshBlobs.length) {
   document.addEventListener('mousemove', (e) => {
     const xPct = e.clientX / window.innerWidth - 0.5;
     const yPct = e.clientY / window.innerHeight - 0.5;
-    if (glow1) glow1.style.transform = `translate(${xPct * 30}px, ${yPct * 30}px)`;
-    if (glow2) glow2.style.transform = `translate(${xPct * -22}px, ${yPct * -22}px)`;
+    meshBlobs.forEach((blob, i) => {
+      const strength = 14 + i * 6;
+      blob.style.marginLeft = `${xPct * strength}px`;
+      blob.style.marginTop = `${yPct * strength}px`;
+    });
   });
 }
 
@@ -227,14 +226,21 @@ if (backToTop) {
 }
 
 // =========================================================
-// MOBILE MENU TOGGLE — reveals the inline-style nav pill in header on small screens
+// MOBILE MENU TOGGLE — reveals the nav pill in the header on small screens
 // =========================================================
 const menuToggle = document.getElementById('menuToggle');
 if (menuToggle) {
   menuToggle.addEventListener('click', () => {
-    headerNav.classList.toggle('mobile-open');
+    pillNav.classList.toggle('mobile-open');
   });
 }
+
+// close the mobile nav once a link is tapped
+pillLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    pillNav.classList.remove('mobile-open');
+  });
+});
 
 // =========================================================
 // CONTACT FORM — builds a mailto: link (fully static, no backend)

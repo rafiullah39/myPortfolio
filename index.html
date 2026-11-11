@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rafi Ullah — Portfolio 2025</title>
-<meta name="description" content="Rafi Ullah — Creative Flutter developer & AI builder. Cross-platform mobile apps, Blazor Server architectures, and generative AI video.">
+<meta name="description" content="Rafi Ullah — Software Engineer, Flutter Developer & AI Builder. Cross-platform mobile apps, Blazor Server architectures, and generative AI video.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,15 +13,20 @@
 </head>
 <body>
 
-<!-- background layers: dotted grid + glow blobs, fixed behind everything -->
+<!-- background layers: animated colour-mesh + dotted grid, fixed behind everything -->
+<div class="bg-mesh" aria-hidden="true">
+  <span class="mesh-blob mesh-blob--1"></span>
+  <span class="mesh-blob mesh-blob--2"></span>
+  <span class="mesh-blob mesh-blob--3"></span>
+  <span class="mesh-blob mesh-blob--4"></span>
+  <span class="mesh-blob mesh-blob--5"></span>
+</div>
 <div class="bg-grid" aria-hidden="true"></div>
-<div class="bg-glow bg-glow--1" aria-hidden="true"></div>
-<div class="bg-glow bg-glow--2" aria-hidden="true"></div>
 
 <!-- custom magnetic cursor ring (desktop only, progressive enhancement) -->
 <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
 
-<!-- ======================= HEADER ======================= -->
+<!-- ======================= HEADER (nav lives ONLY here, sticky) ======================= -->
 <header class="site-header" id="siteHeader">
   <a class="brand" href="#top">
     <span class="brand-mark">
@@ -33,7 +38,7 @@
     </span>
     <span class="brand-text">
       <span class="brand-name">RAFI ULLAH</span>
-      <span class="brand-role">AI &amp; MOBILE ENGINEER</span>
+      <span class="brand-role">SOFTWARE ENGINEER</span>
     </span>
   </a>
 
@@ -45,7 +50,8 @@
   </nav>
 
   <a class="resume-btn" href="assets/Rafi_Ullah_Resume.pdf" download>
-    <i class="fas fa-arrow-down"></i> Resume
+    <span class="resume-btn-icon"><i class="fas fa-arrow-down"></i></span>
+    <span class="resume-btn-text">Resume</span>
   </a>
   <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
 </header>
@@ -82,11 +88,12 @@
         <span class="hero-year">2025</span>
       </h1>
 
-      <p class="hero-tag"><span class="tag-dot"></span> Creative Flutter Developer &amp; AI Builder</p>
+      <p class="hero-tag"><span class="tag-dot"></span> Software Engineer &middot; Flutter Developer &middot; AI Builder</p>
 
       <p class="hero-desc">
-        Undergraduate student at <strong>Air University Islamabad</strong> crafting offline-first Flutter
-        architectures, solid Blazor systems, and generative AI video experiments.
+        I design and ship cross-platform Flutter apps, architect scalable Blazor Server systems, and bring
+        generative AI into real production workflows — with <strong>Air University Islamabad</strong> as
+        home base. Fewer buzzwords, more shipped code.
       </p>
 
       <div class="hud-links">
@@ -111,8 +118,8 @@
     </div>
     <div class="marquee">
       <div class="marquee-track">
-        <span>Flutter / Firebase</span><span>Blazor / C#</span><span>Gemini AI Agents</span><span>JavaScript</span><span>C++</span>
-        <span>Flutter / Firebase</span><span>Blazor / C#</span><span>Gemini AI Agents</span><span>JavaScript</span><span>C++</span>
+        <span>Flutter / Firebase</span><span>Blazor / C#</span><span>AI Agents</span><span>JavaScript</span><span>C++</span><span>DSA</span>
+        <span>Flutter / Firebase</span><span>Blazor / C#</span><span>AI Agents</span><span>JavaScript</span><span>C++</span><span>DSA</span>
       </div>
     </div>
   </div>
@@ -120,20 +127,12 @@
 
 <!-- ======================= PROFILE / ABOUT ======================= -->
 <section class="section" id="profile">
-  <div class="section-nav-wrap">
-    <nav class="pill-nav pill-nav--inline">
-      <span class="pill-highlight" aria-hidden="true"></span>
-      <a href="#profile" class="pill-link active" data-section="profile">Profile</a>
-      <a href="#projects" class="pill-link" data-section="projects">Project</a>
-      <a href="#contact" class="pill-link" data-section="contact">Contact Person</a>
-    </nav>
-  </div>
 
   <div class="profile-grid">
     <div class="id-card reveal">
       <span class="id-card-kicker">Hello, I am</span>
       <h3 class="id-card-name">Rafi Ullah</h3>
-            <div class="id-card-photo">
+      <div class="id-card-photo">
         <img src="assets/rafi.jpeg" alt="Rafi Ullah" class="id-card-real-photo">
       </div>
       <a href="https://airuniversity.edu.pk" target="_blank" rel="noopener" class="id-card-uni">Air University &middot; Islamabad</a>
@@ -154,7 +153,7 @@
         <div class="skill-badge"><span class="skill-icon skill-icon--flutter"><i class="fas fa-mobile-screen"></i></span><span>Flutter</span></div>
         <div class="skill-badge"><span class="skill-icon skill-icon--firebase"><i class="fas fa-fire"></i></span><span>Firebase</span></div>
         <div class="skill-badge"><span class="skill-icon skill-icon--blazor"><i class="fas fa-table-cells-large"></i></span><span>Blazor</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--gemini"><i class="fas fa-wand-magic-sparkles"></i></span><span>Gemini AI</span></div>
+        <div class="skill-badge"><span class="skill-icon skill-icon--js"><i class="fab fa-js"></i></span><span>JavaScript</span></div>
         <div class="skill-badge"><span class="skill-icon skill-icon--dotnet"><i class="fas fa-code"></i></span><span>C# / .NET</span></div>
         <div class="skill-badge"><span class="skill-icon skill-icon--sql"><i class="fas fa-database"></i></span><span>SQL Server</span></div>
         <div class="skill-badge"><span class="skill-icon skill-icon--asm"><i class="fas fa-microchip"></i></span><span>x86 ASM</span></div>
@@ -167,28 +166,42 @@
           <div class="mini-item">
             <span class="mini-dot mini-dot--cyan"></span>
             <div>
-              <p class="mini-title">2022 — Present</p>
+              <p class="mini-title">2024 — Present</p>
               <p class="mini-body">Air University Islamabad</p>
               <p class="mini-meta">BS Computer Science &middot; <span class="accent-cyan">CGPA 3.13</span></p>
             </div>
           </div>
+
+          <h3 class="mini-heading mini-heading--spaced2">Coursework &amp; Semester Projects</h3>
+          <ul class="course-list">
+            <li><i class="fas fa-chevron-right"></i> Data Structures &amp; Algorithms (DSA)</li>
+            <li><i class="fas fa-chevron-right"></i> Object-Oriented Programming (OOP)</li>
+            <li><i class="fas fa-chevron-right"></i> Database Systems</li>
+            <li><i class="fas fa-chevron-right"></i> Computer Networks</li>
+          </ul>
         </div>
+
         <div class="exp-col reveal">
           <h3 class="mini-heading">Experience</h3>
           <div class="mini-item">
             <span class="mini-dot mini-dot--red"></span>
             <div>
               <p class="mini-title">Full Stack AI Fellowship</p>
-              <p class="mini-body">Fellowship Graduate</p>
-              <p class="mini-meta">Git/GitHub, JavaScript, Generative Agents</p>
+              <p class="mini-body">Fellowship Graduate, DevWeekends</p>
+              <ul class="exp-bullets">
+                <li>Collaborative Git/GitHub workflows &amp; branching strategy</li>
+                <li>Built JavaScript algorithm &amp; data-structure projects</li>
+                <li>Experimented with generative AI agents</li>
+              </ul>
             </div>
           </div>
+
+          <h3 class="mini-heading mini-heading--spaced2">Certifications</h3>
           <div class="mini-item">
             <span class="mini-dot mini-dot--red"></span>
             <div>
               <p class="mini-title">freeCodeCamp Certified</p>
-              <p class="mini-body">JavaScript Algorithms &amp; Data Structures</p>
-              <p class="mini-meta">Issued September 2026</p>
+              <p class="mini-meta">JavaScript Algorithms &amp; Data Structures &middot; September 2026</p>
             </div>
           </div>
         </div>
@@ -207,14 +220,14 @@
           <span class="lang-pct accent-purple">90%</span>
         </div>
         <div class="lang-bar">
+          <span class="lang-label">JavaScript</span>
+          <div class="lang-track"><div class="lang-fill lang-fill--yellow" data-pct="88"></div></div>
+          <span class="lang-pct accent-yellow">88%</span>
+        </div>
+        <div class="lang-bar">
           <span class="lang-label">C++ &amp; Low-Level</span>
           <div class="lang-track"><div class="lang-fill lang-fill--orange" data-pct="85"></div></div>
           <span class="lang-pct accent-orange">85%</span>
-        </div>
-        <div class="lang-bar">
-          <span class="lang-label">English / Urdu</span>
-          <div class="lang-track"><div class="lang-fill lang-fill--red" data-pct="100"></div></div>
-          <span class="lang-pct accent-red">100%</span>
         </div>
       </div>
     </div>
@@ -223,14 +236,6 @@
 
 <!-- ======================= PROJECTS ======================= -->
 <section class="section" id="projects">
-  <div class="section-nav-wrap">
-    <nav class="pill-nav pill-nav--inline">
-      <span class="pill-highlight" aria-hidden="true"></span>
-      <a href="#profile" class="pill-link" data-section="profile">Profile</a>
-      <a href="#projects" class="pill-link active" data-section="projects">Project</a>
-      <a href="#contact" class="pill-link" data-section="contact">Contact Person</a>
-    </nav>
-  </div>
 
   <div class="projects-heading reveal">
     <h2 class="big-heading">Recap Project <span class="accent-red-text">2025</span> <span class="prod-pill">Prod Ready</span></h2>
@@ -247,7 +252,7 @@
       </div>
       <h3 class="feature-title">DAIRA — Smart Productivity</h3>
       <p class="feature-desc">A comprehensive mobile productivity and quest-based habit companion built on
-        Flutter &amp; Firebase, infused with Google Gemini AI for contextual assistance and real-time cloud sync.</p>
+        Flutter &amp; Firebase, with Google Gemini AI woven in for contextual assistance and real-time cloud sync.</p>
 
       <div class="daira-showcase">
         <div class="phone-frame-track">
@@ -266,6 +271,12 @@
           <li><i class="fas fa-check"></i> Gemini Prompt Co-pilot</li>
           <li><i class="fas fa-check"></i> Cross-Platform iOS/Android</li>
         </ul>
+      </div>
+
+      <div class="case-study">
+        <div class="case-study-row"><span class="case-label case-label--problem">Problem</span> Habit apps are either too rigid or too shallow to keep users engaged past week one.</div>
+        <div class="case-study-row"><span class="case-label case-label--approach">Approach</span> Quest-based structure + Gemini-powered contextual nudges, offline-first so streaks never break on bad signal.</div>
+        <div class="case-study-row"><span class="case-label case-label--result">Result</span> Fully working cross-platform app with real-time sync and a live analytics dashboard.</div>
       </div>
 
       <div class="feature-footer">
@@ -299,6 +310,12 @@
           <span class="chip chip--green">RBAC Permissions</span>
         </div>
         <p class="browser-caption">.NET Core &middot; Entity Framework</p>
+      </div>
+
+      <div class="case-study">
+        <div class="case-study-row"><span class="case-label case-label--problem">Problem</span> University admin tools were fragmented across legacy systems with no unified role structure.</div>
+        <div class="case-study-row"><span class="case-label case-label--approach">Approach</span> SOLID-architected Blazor Server app with RBAC permissions and a full .NET framework migration.</div>
+        <div class="case-study-row"><span class="case-label case-label--result">Result</span> Single portal covering course management, enrollment, and dean-level oversight dashboards.</div>
       </div>
 
       <div class="feature-footer">
@@ -428,13 +445,6 @@
     </div>
 
     <div class="contact-right reveal">
-      <nav class="pill-nav pill-nav--inline">
-        <span class="pill-highlight" aria-hidden="true"></span>
-        <a href="#profile" class="pill-link" data-section="profile">Profile</a>
-        <a href="#projects" class="pill-link" data-section="projects">Project</a>
-        <a href="#contact" class="pill-link active" data-section="contact">Contact Person</a>
-      </nav>
-
       <h2 class="big-heading">Thank You <span class="hero-year hero-year--inline">2025</span></h2>
       <p class="projects-subtitle">Got a project, freelance Flutter build, or tech question? Drop a signal.</p>
 
