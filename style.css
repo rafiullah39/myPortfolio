@@ -112,7 +112,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var
 .world { position: absolute; inset: 0; cursor: grab; touch-action: none; outline: none; }
 .world.dragging { cursor: grabbing; }
 .world-plane {
-  position: absolute; left: 0; top: 0; width: 3400px; height: 2300px; will-change: transform;
+  position: absolute; left: 0; top: 0; width: 3900px; height: 2500px; will-change: transform;
   background-image: radial-gradient(circle, #ffffff14 1px, transparent 1.4px);
   background-size: 40px 40px;
 }

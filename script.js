@@ -10,7 +10,7 @@ const GH = 'https://github.com/rafiullah39';
 const PROJECTS = [
   {
     id: 'daira', name: 'DAIRA', sub: 'Habit quests with an AI co-pilot', kind: 'Mobile · Flutter', year: '2024 — now',
-    c: '#5b8cff', x: 1300, y: 640, w: 560, ar: '16/10',
+    c: '#5b8cff', x: 1200, y: 1000, w: 560, ar: '16/10', link: ['https://github.com/rafiullah39/DAIRA', 'See the code on GitHub'],
     media: `<div class="phones"><img src="assets/daira/1.jpg" alt=""><img src="assets/daira/3.jpg" alt=""><img src="assets/daira/2.jpg" alt=""></div>`,
     tagline: 'A productivity app that turns habits into quests, with Google Gemini nudging you at the right moment, online or off.',
     role: 'Solo — design, Flutter, Firebase', stack: ['Flutter', 'Dart', 'Firebase Auth', 'Cloud Firestore', 'Gemini API', 'Offline cache'],
@@ -21,7 +21,7 @@ const PROJECTS = [
   },
   {
     id: 'educonnect', name: 'EduConnect', sub: 'University portal on Blazor Server', kind: 'Web · Blazor', year: '2024',
-    c: '#f5a524', x: 2200, y: 1120, w: 620, ar: '16/10',
+    c: '#f5a524', x: 2080, y: 1020, w: 620, ar: '16/10', link: ['https://github.com/rafiullah39/Edu-Portal', 'See the code on GitHub'],
     media: `<img src="assets/educonnect/2.jpg" alt="">`,
     tagline: 'One portal for courses, enrolment and the dean’s overview, built on SOLID architecture with role-based access.',
     role: 'Architecture, backend, UI', stack: ['Blazor Server', 'C#', '.NET', 'Entity Framework', 'SQL Server', 'RBAC'],
@@ -32,7 +32,7 @@ const PROJECTS = [
   },
   {
     id: 'evm', name: 'EVM in 8086', sub: 'A voting machine in raw assembly', kind: 'Low level · ASM', year: '2023',
-    c: '#e8e24f', x: 2450, y: 330, w: 470, ar: '4/3',
+    c: '#e8e24f', x: 2160, y: 240, w: 460, ar: '4/3',
     media: `<div class="code-art"><i>; cast a vote</i>
 <b>VOTE</b>:  mov  ah, 01h
        int  21h
@@ -52,29 +52,29 @@ const PROJECTS = [
   },
   {
     id: 'clientflow', name: 'ClientFlow', sub: 'CRM with live reporting', kind: 'Web · Blazor', year: '2024',
-    c: '#3ddc84', x: 380, y: 1250, w: 460, ar: '4/3',
+    c: '#3ddc84', x: 300, y: 1120, w: 480, ar: '4/3', link: ['https://github.com/rafiullah39/-full-stack-journey', 'See the code on GitHub'],
     media: `<div class="pipeline"><div>Lead<span></span><span></span><span></span></div><div>Contacted<span></span><span></span></div><div>Proposal<span></span><span></span></div><div>Won<span></span></div></div>`,
     tagline: 'A clean client-lifecycle tool: track every lead from first call to signed deal, with reports that update as you work.',
     role: 'Full stack', stack: ['Blazor', 'C#', 'SQL Server', 'Dashboards'],
     problem: 'Small teams run their clients from spreadsheets, and the spreadsheet never says who to call next.',
     build: ['A pipeline you can read at a glance', 'Every client moves through four stages. Reports are SQL views that refresh with each change, so the dashboard is never a day behind.'],
-    art: 'pipeline',
+    art: 'pipeline', photo: 'assets/clientflow/home.png',
     outcomes: [['4-stage pipeline', 'Lead to won'], ['Live reports', 'SQL Server views'], ['One screen', 'Who to call next']],
   },
   {
     id: 'bloodbank', name: 'Blood Bank MS', sub: 'Donor matching for hospitals', kind: 'Desktop · Java', year: '2023',
-    c: '#ff4d5e', x: 1380, y: 1560, w: 430, ar: '4/3',
+    c: '#ff4d5e', x: 1060, y: 1820, w: 460, ar: '4/3', link: ['https://github.com/rafiullah39/BLOOD-BANK-MANAGEMENT-SYSTEM-', 'See the code on GitHub'],
     media: `<div class="blood"><div>A+</div><div class="hit">O−</div><div>B+</div><div>AB+</div><div>A−</div><div>O+</div><div class="hit">B−</div><div>AB−</div></div>`,
     tagline: 'A desktop suite for hospital blood banks: inventory, donor records, and fast compatible-type matching in an emergency.',
     role: 'Team project — matching logic & database', stack: ['Java', 'Swing', 'SQL Server'],
     problem: 'In an emergency, staff were searching paper registers for a compatible donor.',
     build: ['Match first, search second', 'Enter the patient’s blood type and the app lists every compatible unit in stock and every eligible donor, sorted by how recently they gave.'],
-    art: 'blood',
+    art: 'blood', photo: 'assets/blood-bank/main.jpg',
     outcomes: [['8 blood types', 'Full compatibility table'], ['Donor history', 'Eligibility by date'], ['Stock alerts', 'Low-unit warnings']],
   },
   {
     id: 'films', name: 'AI Films', sub: 'Promo reels directed with AI', kind: 'Film · Higgsfield', year: '2025',
-    c: '#2ee6d6', x: 360, y: 300, w: 560, ar: '16/10',
+    c: '#2ee6d6', x: 300, y: 260, w: 560, ar: '16/10',
     media: `<div class="reel"><img src="assets/videos/poster1.jpg" alt=""><img src="assets/videos/poster2.jpg" alt=""><img src="assets/videos/poster3.jpg" alt=""><img src="assets/videos/poster4.jpg" alt=""></div>`,
     tagline: 'Short ads and fashion reels directed with generative video tools. Same habit as code: plan the shot, cut what doesn’t serve it.',
     role: 'Director & editor', stack: ['Higgsfield AI', 'Prompt direction', 'Editing', 'Sound'],
@@ -83,9 +83,53 @@ const PROJECTS = [
     videos: [['assets/videos/clip1.mp4', 'assets/videos/poster1.jpg', 'Cinematic ad'], ['assets/videos/clip2.mp4', 'assets/videos/poster2.jpg', 'Fashion reel'], ['assets/videos/clip3.mp4', 'assets/videos/poster3.jpg', 'AI promo'], ['assets/videos/clip4.mp4', 'assets/videos/poster4.jpg', 'Brand film']],
     outcomes: [['4 films', 'Ads, fashion, brand'], ['Shot lists', 'Before any prompt'], ['Cut to music', 'Edited by hand']],
   },
+  {
+    id: 'selftext', name: 'SelfText', sub: 'Message yourself, get a plan', kind: 'Mobile · Flutter + AI', year: '2026',
+    c: '#7fd1ff', x: 1180, y: 160, w: 520, ar: '16/10', link: ['https://github.com/rafiullah39/SelfTextApp', 'See the code on GitHub'],
+    media: `<div class="phones"><img src="assets/selftext/tasks.png" alt=""><img src="assets/selftext/dashboard.png" alt=""><img src="assets/selftext/calendar.png" alt=""></div>`,
+    tagline: 'A personal productivity app where you text yourself, and your thoughts turn into notes, tasks and reminders. AI drafts a plan; you review it before anything is saved.',
+    role: 'Solo — Flutter app and Python backend', stack: ['Flutter', 'FastAPI', 'Python', 'PostgreSQL', 'Firebase', 'Android'],
+    problem: 'Ideas arrive in a chat-shaped rush. Task apps want forms, fields and due dates before you’ve finished thinking.',
+    build: ['Chat first, structure second', 'You write the way you text. The backend turns messages into suggested tasks and reminders, and nothing is saved until you approve the AI’s plan. Chats, task lists and a calendar all point at the same records.'],
+    shots: { type: 'phones-row', imgs: ['assets/selftext/dashboard.png', 'assets/selftext/tasks.png', 'assets/selftext/calendar.png'] },
+    outcomes: [['Chat → tasks', 'Notes, tasks, reminders'], ['You approve', 'AI plans reviewed first'], ['One calendar', 'Everything connected']],
+  },
+  {
+    id: 'naya', name: 'Naya Purana', sub: 'Thrift storefront for shoes & jackets', kind: 'Web · Next.js', year: '2026',
+    c: '#ff8a3d', x: 3020, y: 1060, w: 580, ar: '16/10', link: ['https://naya-purana.netlify.app/', 'Open the live store'],
+    media: `<img src="assets/naya-purana/home.jpg" alt="">`,
+    tagline: 'A thrift store for shoes and jackets: bold visuals up front, practical shopping underneath — search, filters, condition and size details, and a cart-to-order flow.',
+    role: 'Design and full stack (source private)', stack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Inventory', 'Orders'],
+    problem: 'Second-hand shopping is all about the details — condition, size, the one pair left — and most small stores hide them.',
+    build: ['Bold outside, practical inside', 'The campaign homepage sells the mood; the catalogue does the work, with search, category filters and a product page that leads with condition and size. Orders run against real inventory, so a sold item can’t be bought twice.'],
+    shots: { type: 'web-stack', imgs: ['assets/naya-purana/home.jpg', 'assets/naya-purana/catalog.jpg', 'assets/naya-purana/product.jpg'] },
+    outcomes: [['Search + filters', 'Whole collection'], ['Condition & size', 'On every product'], ['Cart → order', 'Backed by inventory']],
+  },
+  {
+    id: 'airnexus', name: 'Air Nexus', sub: 'Olympiad & innovation portal', kind: 'Web · Event portal', year: '2026',
+    c: '#e8c46a', x: 2980, y: 260, w: 620, ar: '16/10',
+    media: `<img src="assets/airnaxis/home-current.png" alt="">`,
+    tagline: 'An olympiad and innovation portal for Air University: discover the events, follow the programme, and move from a striking first impression into the details.',
+    role: 'Design and front end', stack: ['HTML', 'CSS', 'JavaScript', 'Responsive design'],
+    problem: 'University event pages are usually a PDF and a form. Nobody gets excited by a PDF.',
+    build: ['First the feeling, then the facts', 'A navy-and-gold hero sets the tone, then the events page lays out every competition with what you need to sign up. The whole thing holds together on a phone, where most students will open it.'],
+    shots: { type: 'web-stack', imgs: ['assets/airnaxis/home-current.png', 'assets/airnaxis/events-current.png', 'assets/airnaxis/mobile.png'] },
+    outcomes: [['Event universe', 'Every competition listed'], ['Mobile ready', 'Built for phones'], ['Navy + gold', 'University identity']],
+  },
+  {
+    id: 'watch', name: 'RK Horology', sub: 'Meridian watch storefront', kind: 'Web · Editorial commerce', year: '2026',
+    c: '#9fb4c8', x: 2240, y: 1800, w: 580, ar: '16/10',
+    media: `<img src="assets/watch/meridian-slate.jpg" alt="">`,
+    tagline: 'A restrained watch storefront where the campaign leads: scroll-driven storytelling, quick product views, a bag that remembers you, and an honest checkout review.',
+    role: 'Design and front end', stack: ['HTML', 'CSS', 'JavaScript', 'Local storage'],
+    problem: 'Luxury stores either shout or bury the product. A watch should be allowed to sit still and be looked at.',
+    build: ['Let the campaign lead', 'Each colourway of the Meridian gets its own scene as you scroll. Quick views open without leaving the story, the bag persists between visits, and checkout ends on a clear review rather than a fake payment.'],
+    shots: { type: 'web-stack', imgs: ['assets/watch/meridian-slate.jpg', 'assets/watch/meridian-rose.jpg', 'assets/watch/meridian-cobalt.jpg'] },
+    outcomes: [['3 colourways', 'Slate, rose, cobalt'], ['Quick views', 'Without leaving the story'], ['Persistent bag', 'Saved locally']],
+  },
 ];
 const LABELS = [
-  ['Mobile', 1180, 470], ['Web', 2600, 980], ['Low level', 2880, 250], ['Film', 260, 160], ['Data', 260, 1110],
+  ['Mobile', 1100, 820], ['Web', 2700, 900], ['Low level', 2160, 90], ['Film', 260, 110], ['Data', 260, 980], ['Commerce', 2900, 1620], ['Events', 3200, 90],
 ];
 
 /* ---------- 2. THE WORK MAP ---------- */
@@ -95,7 +139,7 @@ const plane = document.getElementById('worldPlane');
 const paths = document.getElementById('worldPaths');
 const minimap = document.getElementById('minimap');
 const mmView = document.getElementById('minimapView');
-const PW = 3400, PH = 2300;
+const PW = 3900, PH = 2500;
 
 PROJECTS.forEach((p, i) => {
   const n = document.createElement('a');
@@ -120,7 +164,7 @@ LABELS.forEach(([t, x, y]) => {
 // dashed trail linking the projects in story order
 paths.setAttribute('viewBox', `0 0 ${PW} ${PH}`);
 const centre = p => [p.x + p.w / 2, p.y + 160];
-const order = ['films', 'daira', 'evm', 'educonnect', 'bloodbank', 'clientflow'].map(id => PROJECTS.find(p => p.id === id));
+const order = ['films', 'selftext', 'daira', 'clientflow', 'bloodbank', 'watch', 'naya', 'educonnect', 'evm', 'airnexus'].map(id => PROJECTS.find(p => p.id === id));
 let d = '';
 order.forEach((p, i) => {
   const [x, y] = centre(p);
@@ -249,7 +293,7 @@ const scroller = document.getElementById('storyScroll');
 const bar = document.getElementById('storyProgress');
 let lastOpener = null, io;
 
-const artFor = p => p.art ? `<div class="ch-art" style="--c:${p.c}">${p.media}</div>` : '';
+const artFor = p => p.photo ? `<img src="${p.photo}" alt="${p.name} screen" style="border-radius:8px;border:1px solid var(--line)">` : p.art ? `<div class="ch-art" style="--c:${p.c}">${p.media}</div>` : '';
 function chapters(p) {
   const i = PROJECTS.indexOf(p), next = PROJECTS[(i + 1) % PROJECTS.length];
   const shots = p.shots
@@ -273,7 +317,7 @@ function chapters(p) {
   ${shots}
   <section class="ch"><div class="wrap"><p class="ch-kicker rv">04 — What shipped</p>
     <div class="outcomes rv">${p.outcomes.map(([a, b]) => `<div><strong>${a}</strong><span>${b}</span></div>`).join('')}</div>
-    <div class="ch-actions rv"><a class="btn btn--ghost" href="${GH}" target="_blank" rel="noopener">See the code on GitHub <span aria-hidden="true">↗</span></a></div>
+    <div class="ch-actions rv"><a class="btn btn--ghost" href="${(p.link || [GH])[0]}" target="_blank" rel="noopener">${(p.link || [0, 'More on GitHub'])[1]} <span aria-hidden="true">↗</span></a></div>
   </div></section>
   <section class="ch ch-next"><div class="wrap">
     <button class="next-link" data-next="${next.id}" style="--nc:${next.c}"><small>Keep exploring — next project</small><strong>${next.name} →</strong></button>
