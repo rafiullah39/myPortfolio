@@ -41,6 +41,15 @@
 .ribbon-window{flex:1}
 .horizontal-projects .scene-panels{display:flex;position:relative;gap:24px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#2e8275 #dcece6;padding-bottom:14px;align-items:stretch}
 .horizontal-projects .scene-panel{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;position:relative;opacity:1;transform:none;background:radial-gradient(ellipse at 95% 0,#c0e7df,transparent 65%),#e0eee8;color:#183d35;border:1px solid #79aca0;box-shadow:none;padding:32px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-rows:auto auto auto 1fr auto;column-gap:35px;align-content:start;isolation:isolate}
+.horizontal-projects .project-depth-card{overflow:hidden;transition:transform .7s cubic-bezier(.2,.8,.2,1),box-shadow .7s ease,background .7s ease}
+.horizontal-projects .project-depth-card:hover{transform:perspective(1400px) rotateY(-1.5deg) translateY(-6px);box-shadow:0 28px 55px #123f3030}
+.horizontal-projects .project-depth-card--airnaxis{background:radial-gradient(circle at 90% 12%,#7bc9bd66,transparent 32%),linear-gradient(135deg,#dceeea,#f2f6ef)}
+.horizontal-projects .project-depth-card--watch{background:radial-gradient(circle at 88% 15%,#bdcadf99,transparent 34%),linear-gradient(135deg,#e4ebf1,#f7f5ee)}
+.browser-frame--depth{transition:transform .8s cubic-bezier(.2,.8,.2,1),box-shadow .8s ease;border-width:1.5px}
+.project-depth-card:hover .browser-frame--depth{transform:translate3d(0,-5px,0) scale(1.012);box-shadow:0 20px 40px #173f3230}
+.case-dialog{opacity:0;transform:translateY(28px) scale(.96);transition:opacity .18s ease,transform .42s cubic-bezier(.2,.8,.2,1)}
+.case-dialog.is-open{opacity:1;transform:translateY(0) scale(1)}
+.case-dialog[data-project="airnaxis"]{border-color:#278f83}.case-dialog[data-project="watch"]{border-color:#647795}
 .horizontal-projects .feature-top,.horizontal-projects .small-top,.horizontal-projects .feature-title,.horizontal-projects .small-title,.horizontal-projects .case-button,.horizontal-projects .feature-desc,.horizontal-projects .small-desc{grid-column:1}
 .horizontal-projects .feature-title,.horizontal-projects .small-title{font-size:clamp(29px,3.2vw,49px);color:#123b31;margin:23px 0}
 .horizontal-projects .feature-desc,.horizontal-projects .small-desc{color:#35584e;font-size:15px}
