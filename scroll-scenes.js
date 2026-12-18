@@ -3,16 +3,16 @@ const projectSection = document.getElementById('projects');
 const projectOrder = ['selftext', 'naya', 'airnaxis', 'watch', 'daira', 'crm', 'blood', 'evm', 'edu'];
 const projectCards = projectOrder.map(key => projectSection.querySelector(`[data-project="${key}"]`)).filter(Boolean);
 const road = document.createElement('div');
-road.className = 'project-scenes project-road';
-road.setAttribute('aria-label', 'Project road — scroll to explore each build');
+road.className = 'project-scenes project-strip';
+road.setAttribute('aria-label', 'Project strip — scroll sideways to explore each build');
 const track = document.createElement('div');
-track.className = 'scene-panels project-road-track';
-track.id = 'project-road-track';
+track.className = 'scene-panels project-strip-track';
+track.id = 'project-strip-track';
 road.append(track);
 projectSection.insertBefore(road, projectSection.querySelector('.feature-grid'));
 projectCards.forEach((card, index) => {
   card.classList.remove('reveal');
-  card.classList.add('scene-panel', 'road-chapter');
+  card.classList.add('scene-panel', 'strip-card');
   card.dataset.projectNumber = String(index + 1).padStart(2, '0');
   card.style.setProperty('--chapter-index', index);
   track.append(card);
@@ -23,7 +23,7 @@ projectSection.querySelector('.small-grid')?.remove();
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const updateChapterMotion = () => {
   if (reduced.matches) return;
-  document.querySelectorAll('.road-chapter').forEach(chapter => {
+  document.querySelectorAll('.strip-card').forEach(chapter => {
     const rect = chapter.getBoundingClientRect();
     const progress = Math.max(0, Math.min(1, 1 - Math.abs(rect.top + rect.height / 2 - innerHeight / 2) / (innerHeight * .9)));
     chapter.style.setProperty('--chapter-focus', progress.toFixed(3));
@@ -37,3 +37,8 @@ addEventListener('scroll', () => {
 }, { passive: true });
 addEventListener('resize', updateChapterMotion);
 updateChapterMotion();
+track.addEventListener('wheel', event => {
+  if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+  event.preventDefault();
+  track.scrollLeft += event.deltaY;
+}, {passive:false});

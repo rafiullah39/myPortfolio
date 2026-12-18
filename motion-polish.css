@@ -99,5 +99,23 @@ html.wheel-softening{scroll-behavior:auto}
 @media(max-width:760px){.project-road .road-chapter{display:flex;flex-direction:column;min-height:0;gap:0;margin-bottom:40px;padding:26px;border-radius:20px}.project-road .road-chapter .feature-title{font-size:42px}.project-road .road-chapter .browser-frame,.project-road .road-chapter .daira-showcase,.project-road .road-chapter .project-capture{order:3;margin-top:25px;transform:none}.project-road .road-chapter .feature-footer{order:4}.project-road .browser-screen-track{grid-template-columns:1fr}.project-road .browser-screen-track img{height:260px}.project-road .road-chapter .feature-desc{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.project-road .road-chapter{opacity:1;transform:none}.project-road .road-chapter .browser-frame{transform:none}}
 
+/* Compact horizontal project band: projects travel right-to-left in one viewport. */
+.project-strip{margin-top:18px;overflow:hidden}
+.project-strip-track{display:flex;gap:20px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 5px 28px;scrollbar-width:thin;scrollbar-color:#1f7565 #dcebe4}
+.project-strip .strip-card{flex:0 0 min(86vw,1120px);min-height:0;height:clamp(430px,58vh,610px);padding:clamp(24px,3.4vw,48px);display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);grid-template-rows:auto auto auto 1fr auto;gap:0 5%;align-items:start;position:relative;overflow:hidden;scroll-snap-align:start;border-radius:22px;color:#173c31;background:linear-gradient(125deg,#dceee8,#f7f7ef 74%);border:1px solid #6aa898;box-shadow:0 18px 42px #174b3b20;opacity:1;transform:translateX(calc((1 - var(--chapter-focus,1)) * 26px));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+.project-strip .strip-card.is-focused{box-shadow:0 26px 55px #174b3b32}
+.project-strip .strip-card:before{content:attr(data-project-number);position:absolute;right:2%;top:-5%;font:700 clamp(90px,13vw,190px)/1 'Space Grotesk',sans-serif;letter-spacing:-.12em;color:#176b5b0a;pointer-events:none;z-index:0}
+.project-strip .strip-card>*{position:relative;z-index:1}
+.project-strip .strip-card .feature-top,.project-strip .strip-card .feature-title,.project-strip .strip-card .case-button,.project-strip .strip-card .feature-desc{grid-column:1}
+.project-strip .strip-card .feature-title{font-size:clamp(32px,3.8vw,60px);line-height:1;letter-spacing:-.06em;margin:18px 0 14px;color:#102e25}
+.project-strip .strip-card .feature-desc{font-size:clamp(14px,1.2vw,17px);line-height:1.65;color:#294f43;max-width:470px}
+.project-strip .strip-card .feature-tag,.project-strip .strip-card .feature-year{color:#185f50}
+.project-strip .strip-card .browser-frame,.project-strip .strip-card .daira-showcase,.project-strip .strip-card .project-capture{grid-column:2;grid-row:1/5;align-self:center;width:100%;margin:0;transform:none}
+.project-strip .strip-card .feature-footer,.project-strip .strip-card .small-footer{grid-column:1/-1;grid-row:5;width:100%;margin-top:18px;color:#275247}
+.project-strip .browser-screen-track{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;overflow:hidden;padding:10px}
+.project-strip .browser-screen-track img{width:100%;height:clamp(190px,28vh,285px);object-fit:cover;flex:none}
+.project-strip .gallery-controls{display:none!important}
+@media(max-width:760px){.project-strip-track{gap:12px}.project-strip .strip-card{flex-basis:92vw;height:auto;display:flex;flex-direction:column;padding:24px}.project-strip .strip-card .browser-frame,.project-strip .strip-card .daira-showcase{margin-top:20px}.project-strip .browser-screen-track{grid-template-columns:1fr 1fr}.project-strip .browser-screen-track img{height:180px}.project-strip .strip-card .feature-footer{margin-top:20px}}
+
 .selftext-showcase .phone-frame img{object-fit:contain;background:#f5f8f2}.selftext-screen-note{margin:12px 0 0;text-align:center;font-size:10px;font-weight:600;color:#315f50}.horizontal-projects .selftext-showcase .phone-frame{border-radius:20px;box-shadow:0 10px 20px #21584220;rotate:0;transform:none}.horizontal-projects .selftext-showcase .phone-frame-track{align-items:center}
 .horizontal-projects .scene-controls{display:flex}
