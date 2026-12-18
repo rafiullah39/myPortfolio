@@ -3,484 +3,146 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rafi Ullah — Portfolio 2025</title>
-<meta name="description" content="Rafi Ullah — Software Engineer, Flutter Developer & AI Builder. Cross-platform mobile apps, Blazor Server architectures, and generative AI video.">
-
+<title>Rafi Ullah — Software engineer, Flutter & Blazor</title>
+<meta name="description" content="Rafi Ullah builds Flutter apps, Blazor Server systems and AI-directed video. Explore the work as a map.">
+<meta name="theme-color" content="#0d0d0c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- background layers: animated colour-mesh + dotted grid, fixed behind everything -->
-<div class="bg-mesh" aria-hidden="true">
-  <span class="mesh-blob mesh-blob--1"></span>
-  <span class="mesh-blob mesh-blob--2"></span>
-  <span class="mesh-blob mesh-blob--3"></span>
-  <span class="mesh-blob mesh-blob--4"></span>
-  <span class="mesh-blob mesh-blob--5"></span>
-</div>
-<div class="bg-grid" aria-hidden="true"></div>
-
-<!-- custom magnetic cursor ring (desktop only, progressive enhancement) -->
-<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
-
-<!-- ======================= HEADER (nav lives ONLY here, sticky) ======================= -->
-<header class="site-header" id="siteHeader">
-  <a class="brand" href="#top">
-    <span class="brand-mark">
-      <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true">
-        <path d="M2 9V2h7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M30 23v7h-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-        <text x="16" y="21" font-family="Archivo Black" font-size="14" fill="currentColor" text-anchor="middle">R</text>
-      </svg>
-    </span>
-    <span class="brand-text">
-      <span class="brand-name">RAFI ULLAH</span>
-      <span class="brand-role">SOFTWARE ENGINEER</span>
-    </span>
-  </a>
-
-  <nav class="pill-nav" id="pillNav">
-    <span class="pill-highlight" id="pillHighlight" aria-hidden="true"></span>
-    <a href="#profile" class="pill-link active" data-section="profile">Profile</a>
-    <a href="#projects" class="pill-link" data-section="projects">Project</a>
-    <a href="#contact" class="pill-link" data-section="contact">Contact Person</a>
+<header class="nav" id="nav">
+  <a class="nav-mark" href="#top" aria-label="Rafi Ullah, home">RU<span>.</span></a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
   </nav>
-
-  <a class="resume-btn" href="assets/Rafi_Ullah_Resume.pdf" download>
-    <span class="resume-btn-icon"><i class="fas fa-arrow-down"></i></span>
-    <span class="resume-btn-text">Resume</span>
-  </a>
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+  <a class="btn btn--ghost btn--sm" href="assets/Rafi_Ullah_Resume.pdf" download>Download CV</a>
 </header>
 
-<!-- ======================= HERO ======================= -->
+<main id="main">
+
+<!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero-inner">
-
-    <div class="hero-avatar-wrap" id="avatarTilt">
-      <div class="hero-avatar-card">
-        <svg class="avatar-illustration" viewBox="0 0 200 200" aria-hidden="true">
-          <circle cx="100" cy="100" r="92" fill="#12283a"/>
-          <path d="M40 165c0-38 27-65 60-65s60 27 60 65" fill="#0b1c2a"/>
-          <circle cx="100" cy="88" r="46" fill="#f2c49b"/>
-          <path d="M54 78c0-34 20-56 46-56s46 22 46 56c0-8-6-14-10-14-4-14-16-22-36-22s-32 8-36 22c-4 0-10 6-10 14z" fill="#101820"/>
-          <rect x="60" y="82" width="34" height="20" rx="9" fill="#0d1f2b" stroke="#22e5e5" stroke-width="3"/>
-          <rect x="106" y="82" width="34" height="20" rx="9" fill="#0d1f2b" stroke="#22e5e5" stroke-width="3"/>
-          <line x1="94" y1="90" x2="106" y2="90" stroke="#22e5e5" stroke-width="3"/>
-          <path d="M70 120q30 18 60 0" fill="none" stroke="#7a3e2a" stroke-width="4" stroke-linecap="round"/>
-          <path d="M40 172c4-30 26-50 60-50s56 20 60 50z" fill="#0d1420"/>
-          <path d="M92 124c4 6 12 6 16 0l6 10c-8 8-20 8-28 0z" fill="#e2412e"/>
-        </svg>
-        <div class="avatar-readout">
-          <span class="readout-id">SYS ID: RU-05</span>
-          <span class="readout-main">5TH SEM CS</span>
-          <span class="readout-sub">CGPA 3.13 / 4.0</span>
-        </div>
-      </div>
-    </div>
-
+  <div class="wrap hero-grid">
     <div class="hero-copy">
+      <p class="eyebrow"><span class="live"></span> Available for internships &amp; freelance · Islamabad</p>
       <h1 class="hero-title">
-        PORTFOLIO
-        <span class="hero-year">2025</span>
+        <span class="line"><span>I build apps</span></span>
+        <span class="line"><span>people <em>actually</em></span></span>
+        <span class="line"><span>keep opening.</span></span>
       </h1>
-
-      <p class="hero-tag"><span class="tag-dot"></span> Software Engineer &middot; Flutter Developer &middot; AI Builder</p>
-
-      <p class="hero-desc">
-        I design and ship cross-platform Flutter apps, architect scalable Blazor Server systems, and bring
-        generative AI into real production workflows — with <strong>Air University Islamabad</strong> as
-        home base. Fewer buzzwords, more shipped code.
-      </p>
-
-      <div class="hud-links">
-        <button class="hud-link" id="hudReel">
-          <span class="hud-label">Start Reel</span><span class="hud-key">[Enter]</span>
-        </button>
-        <button class="hud-link" id="hudSkills">
-          <span class="hud-label">Skills &amp; Spec</span><span class="hud-key">[Tab]</span>
-        </button>
-        <button class="hud-link" id="hudPing">
-          <span class="hud-label">Direct Ping</span><span class="hud-key">[Esc]</span>
-        </button>
+      <p class="hero-lede">Rafi Ullah — CS student at Air University. Flutter apps on the phone, Blazor Server on the back office, and AI-directed video on the side. Six projects, one map.</p>
+      <div class="hero-actions">
+        <a class="btn btn--solid" href="#work" data-enter-world>Explore the work map <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
       </div>
     </div>
+    <figure class="hero-photo">
+      <img src="assets/rafi.jpeg" alt="Portrait of Rafi Ullah">
+      <div class="hero-stamp">
+        <span>BS CS · 5th semester</span>
+        <strong>Swat → Islamabad</strong>
+      </div>
+    </figure>
   </div>
-
-  <div class="hero-footer">
-    <div class="hero-footer-left">
-      <span class="status-dot"></span> Open for Creative Builds 2025
-      <span class="sep">|</span>
-      Swat &rarr; Islamabad, PK
-    </div>
-    <div class="marquee">
-      <div class="marquee-track">
-        <span>Flutter / Firebase</span><span>Blazor / C#</span><span>AI Agents</span><span>JavaScript</span><span>C++</span><span>DSA</span>
-        <span>Flutter / Firebase</span><span>Blazor / C#</span><span>AI Agents</span><span>JavaScript</span><span>C++</span><span>DSA</span>
-      </div>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Flutter</span><span>Firebase</span><span>Gemini API</span><span>Blazor Server</span><span>C# / .NET</span><span>SQL Server</span><span>x86 Assembly</span><span>Higgsfield AI</span>
+      <span>Flutter</span><span>Firebase</span><span>Gemini API</span><span>Blazor Server</span><span>C# / .NET</span><span>SQL Server</span><span>x86 Assembly</span><span>Higgsfield AI</span>
     </div>
   </div>
 </section>
 
-<!-- ======================= PROFILE / ABOUT ======================= -->
-<section class="section" id="profile">
-
-  <div class="profile-grid">
-    <div class="id-card reveal">
-      <span class="id-card-kicker">Hello, I am</span>
-      <h3 class="id-card-name">Rafi Ullah</h3>
-      <div class="id-card-photo">
-        <img src="assets/rafi.jpeg" alt="Rafi Ullah" class="id-card-real-photo">
-      </div>
-      <a href="https://airuniversity.edu.pk" target="_blank" rel="noopener" class="id-card-uni">Air University &middot; Islamabad</a>
-      <p class="id-card-native">Native: Swat, Khyber Pakhtunkhwa</p>
-    </div>
-
-    <div class="profile-content">
-      <h2 class="section-heading"><span class="heading-bullet heading-bullet--cyan"></span>About Me</h2>
-      <p class="about-text reveal">
-        Hi, I'm Rafi Ullah. I specialize in building robust cross-platform mobile applications in Flutter
-        and architecting enterprise web applications powered by Blazor Server and .NET. Alongside traditional
-        software engineering, I direct creative AI content and experiment with generative media engines to
-        merge logic with visual impact.
-      </p>
-
-      <h2 class="section-heading"><span class="heading-bullet heading-bullet--red"></span>Software Skills</h2>
-      <div class="skills-row reveal">
-        <div class="skill-badge"><span class="skill-icon skill-icon--flutter"><i class="fas fa-mobile-screen"></i></span><span>Flutter</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--firebase"><i class="fas fa-fire"></i></span><span>Firebase</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--blazor"><i class="fas fa-table-cells-large"></i></span><span>Blazor</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--js"><i class="fab fa-js"></i></span><span>JavaScript</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--dotnet"><i class="fas fa-code"></i></span><span>C# / .NET</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--sql"><i class="fas fa-database"></i></span><span>SQL Server</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--asm"><i class="fas fa-microchip"></i></span><span>x86 ASM</span></div>
-        <div class="skill-badge"><span class="skill-icon skill-icon--cpp"><i class="fas fa-plus"></i></span><span>C++</span></div>
-      </div>
-
-      <div class="edu-exp-grid">
-        <div class="edu-col reveal">
-          <h3 class="mini-heading">Education</h3>
-          <div class="mini-item">
-            <span class="mini-dot mini-dot--cyan"></span>
-            <div>
-              <p class="mini-title">2024 — Present</p>
-              <p class="mini-body">Air University Islamabad</p>
-              <p class="mini-meta">BS Computer Science &middot; <span class="accent-cyan">CGPA 3.13</span></p>
-            </div>
-          </div>
-
-          <h3 class="mini-heading mini-heading--spaced2">Coursework &amp; Semester Projects</h3>
-          <ul class="course-list">
-            <li><i class="fas fa-chevron-right"></i> Data Structures &amp; Algorithms (DSA)</li>
-            <li><i class="fas fa-chevron-right"></i> Object-Oriented Programming (OOP)</li>
-            <li><i class="fas fa-chevron-right"></i> Database Systems</li>
-            <li><i class="fas fa-chevron-right"></i> Computer Networks</li>
-          </ul>
-        </div>
-
-        <div class="exp-col reveal">
-          <h3 class="mini-heading">Experience</h3>
-          <div class="mini-item">
-            <span class="mini-dot mini-dot--red"></span>
-            <div>
-              <p class="mini-title">Full Stack AI Fellowship</p>
-              <p class="mini-body">Fellowship Graduate, DevWeekends</p>
-              <ul class="exp-bullets">
-                <li>Collaborative Git/GitHub workflows &amp; branching strategy</li>
-                <li>Built JavaScript algorithm &amp; data-structure projects</li>
-                <li>Experimented with generative AI agents</li>
-              </ul>
-            </div>
-          </div>
-
-          <h3 class="mini-heading mini-heading--spaced2">Certifications</h3>
-          <div class="mini-item">
-            <span class="mini-dot mini-dot--red"></span>
-            <div>
-              <p class="mini-title">freeCodeCamp Certified</p>
-              <p class="mini-meta">JavaScript Algorithms &amp; Data Structures &middot; September 2026</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <h3 class="mini-heading mini-heading--spaced">Language [Communication &amp; Code]</h3>
-      <div class="lang-bars reveal">
-        <div class="lang-bar">
-          <span class="lang-label">Dart &amp; Flutter</span>
-          <div class="lang-track"><div class="lang-fill lang-fill--cyan" data-pct="95"></div></div>
-          <span class="lang-pct accent-cyan">95%</span>
-        </div>
-        <div class="lang-bar">
-          <span class="lang-label">C# &amp; Blazor</span>
-          <div class="lang-track"><div class="lang-fill lang-fill--purple" data-pct="90"></div></div>
-          <span class="lang-pct accent-purple">90%</span>
-        </div>
-        <div class="lang-bar">
-          <span class="lang-label">JavaScript</span>
-          <div class="lang-track"><div class="lang-fill lang-fill--yellow" data-pct="88"></div></div>
-          <span class="lang-pct accent-yellow">88%</span>
-        </div>
-        <div class="lang-bar">
-          <span class="lang-label">C++ &amp; Low-Level</span>
-          <div class="lang-track"><div class="lang-fill lang-fill--orange" data-pct="85"></div></div>
-          <span class="lang-pct accent-orange">85%</span>
-        </div>
-      </div>
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <h2 class="section-title">From an assembly-language voting machine to a Gemini-powered habit app.</h2>
+    <div class="about-body">
+      <p>I started low — registers, memory buffers, an 8086 voting machine — and worked my way up the stack. Today most of my time goes into <strong>Flutter + Firebase</strong> mobile apps and <strong>Blazor Server</strong> systems built on SOLID principles.</p>
+      <p>Outside code I direct short AI films and fashion reels. It taught me the thing I bring back to engineering: every screen is a shot, and it needs a reason to be there.</p>
+      <dl class="facts">
+        <div><dt>Study</dt><dd>BS Computer Science, Air University · CGPA 3.13</dd></div>
+        <div><dt>Fellowship</dt><dd>Full Stack AI Fellowship, DevWeekends</dd></div>
+        <div><dt>Certified</dt><dd>freeCodeCamp — JS Algorithms &amp; Data Structures</dd></div>
+        <div><dt>Stack</dt><dd>Dart · C# · JavaScript · C++ · SQL · x86 ASM</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- ======================= PROJECTS ======================= -->
-<section class="section" id="projects">
-
-  <div class="projects-heading reveal">
-    <h2 class="big-heading">Recap Project <span class="accent-red-text">2025</span> <span class="prod-pill">Prod Ready</span></h2>
-    <p class="projects-subtitle">Mobile Apps &middot; Blazor Server Architectures &middot; Low Level Computing</p>
-  </div>
-
-  <div class="feature-grid">
-
-    <!-- DAIRA -->
-    <article class="feature-card reveal">
-      <div class="feature-top">
-        <span class="feature-tag feature-tag--cyan">Mobile &middot; Flutter + AI</span>
-        <span class="feature-year">2024 — Active</span>
-      </div>
-      <h3 class="feature-title">DAIRA — Smart Productivity</h3>
-      <p class="feature-desc">A comprehensive mobile productivity and quest-based habit companion built on
-        Flutter &amp; Firebase, with Google Gemini AI woven in for contextual assistance and real-time cloud sync.</p>
-
-      <div class="daira-showcase">
-        <div class="phone-frame-track">
-          <div class="phone-frame">
-            <img src="assets/daira/1.jpg" alt="DAIRA login screen" loading="lazy">
-          </div>
-          <div class="phone-frame">
-            <img src="assets/daira/2.jpg" alt="DAIRA analytics screen" loading="lazy">
-          </div>
-          <div class="phone-frame">
-            <img src="assets/daira/3.jpg" alt="DAIRA home screen with active quests" loading="lazy">
-          </div>
-        </div>
-        <ul class="feature-checklist">
-          <li><i class="fas fa-check"></i> Offline-first Cache</li>
-          <li><i class="fas fa-check"></i> Gemini Prompt Co-pilot</li>
-          <li><i class="fas fa-check"></i> Cross-Platform iOS/Android</li>
-        </ul>
-      </div>
-
-      <div class="case-study">
-        <div class="case-study-row"><span class="case-label case-label--problem">Problem</span> Habit apps are either too rigid or too shallow to keep users engaged past week one.</div>
-        <div class="case-study-row"><span class="case-label case-label--approach">Approach</span> Quest-based structure + Gemini-powered contextual nudges, offline-first so streaks never break on bad signal.</div>
-        <div class="case-study-row"><span class="case-label case-label--result">Result</span> Fully working cross-platform app with real-time sync and a live analytics dashboard.</div>
-      </div>
-
-      <div class="feature-footer">
-        <span class="feature-hashtags">#Flutter #Firebase #Gemini</span>
-        <a class="feature-link" href="https://github.com/rafiullah39" target="_blank" rel="noopener">View Source <i class="fas fa-arrow-up-right-from-square"></i></a>
-      </div>
-    </article>
-
-    <!-- EDUCONNECT -->
-    <article class="feature-card reveal">
-      <div class="feature-top">
-        <span class="feature-tag feature-tag--purple"><i class="fas fa-square"></i> Web &middot; Blazor Server</span>
-        <span class="feature-year">2024</span>
-      </div>
-      <h3 class="feature-title">EduConnect</h3>
-      <p class="feature-desc">Full-scale education portal engineered with SOLID architecture in Blazor Server
-        and .NET, featuring a full framework compatibility migration and role-based permissions.</p>
-
-      <div class="browser-frame">
-        <div class="browser-topbar">
-          <span class="tl tl-red"></span><span class="tl tl-yellow"></span><span class="tl tl-green"></span>
-          <span class="browser-url">educonnect.portal/#/dean-console</span>
-        </div>
-        <div class="browser-screen-track">
-          <img src="assets/educonnect/1.jpg" alt="EduConnect sign-in portal" loading="lazy">
-          <img src="assets/educonnect/2.jpg" alt="EduConnect course management dashboard" loading="lazy">
-          <img src="assets/educonnect/3.jpg" alt="EduConnect academic dean overview" loading="lazy">
-        </div>
-        <div class="browser-tags">
-          <span class="chip chip--purple">SOLID Architecture</span>
-          <span class="chip chip--green">RBAC Permissions</span>
-        </div>
-        <p class="browser-caption">.NET Core &middot; Entity Framework</p>
-      </div>
-
-      <div class="case-study">
-        <div class="case-study-row"><span class="case-label case-label--problem">Problem</span> University admin tools were fragmented across legacy systems with no unified role structure.</div>
-        <div class="case-study-row"><span class="case-label case-label--approach">Approach</span> SOLID-architected Blazor Server app with RBAC permissions and a full .NET framework migration.</div>
-        <div class="case-study-row"><span class="case-label case-label--result">Result</span> Single portal covering course management, enrollment, and dean-level oversight dashboards.</div>
-      </div>
-
-      <div class="feature-footer">
-        <span class="feature-hashtags">#Blazor #C# #SQL</span>
-        <a class="feature-link" href="https://github.com/rafiullah39" target="_blank" rel="noopener">Case Code <i class="fas fa-arrow-up-right-from-square"></i></a>
-      </div>
-    </article>
-  </div>
-
-  <div class="small-grid">
-    <article class="small-card reveal">
-      <div class="small-top">
-        <span class="small-tag accent-cyan"><i class="fas fa-diagram-project"></i> CRM App</span>
-        <span class="feature-year">2024</span>
-      </div>
-      <h4 class="small-title">ClientFlow CRM</h4>
-      <p class="small-desc">Clean client lifecycle and relationship management platform with dynamic
-        reporting dashboards and SQL Server persistence.</p>
-      <div class="small-footer">
-        <span>Blazor / SQL</span>
-        <a href="https://github.com/rafiullah39" target="_blank" rel="noopener" class="repo-link accent-cyan">Repo <i class="fas fa-arrow-up-right-from-square"></i></a>
-      </div>
-    </article>
-
-    <article class="small-card reveal">
-      <div class="small-top">
-        <span class="small-tag accent-red"><i class="fas fa-heart-pulse"></i> Desktop</span>
-        <span class="feature-year">2023</span>
-      </div>
-      <h4 class="small-title">Blood Bank MS</h4>
-      <p class="small-desc">Desktop management suite for hospital blood bank inventory, donor tracking,
-        and emergency blood matching workflows.</p>
-      <div class="small-footer">
-        <span>Java / SQL Server</span>
-        <a href="https://github.com/rafiullah39" target="_blank" rel="noopener" class="repo-link accent-red">Repo <i class="fas fa-arrow-up-right-from-square"></i></a>
-      </div>
-    </article>
-
-    <article class="small-card reveal">
-      <div class="small-top">
-        <span class="small-tag accent-yellow"><i class="fas fa-gear"></i> Hardware / ASM</span>
-        <span class="feature-year">2023</span>
-      </div>
-      <h4 class="small-title">EVM in 8086 ASM</h4>
-      <p class="small-desc">Electronic Voting Machine written right in x86 microprocessor assembly —
-        engineered core candidate voting routines and memory buffers.</p>
-      <div class="small-footer">
-        <span>EMU8086 / ASM</span>
-        <a href="https://github.com/rafiullah39" target="_blank" rel="noopener" class="repo-link accent-yellow">Repo <i class="fas fa-arrow-up-right-from-square"></i></a>
-      </div>
-    </article>
-  </div>
-
-  <!-- ======================= AI VIDEO PLAYGROUND ======================= -->
-  <div class="video-panel reveal">
-    <div class="video-panel-head">
-      <div>
-        <p class="video-kicker">Director Meets Developer</p>
-        <h2 class="big-heading big-heading--sm">AI Video &amp; Promo Playground</h2>
-      </div>
-      <span class="video-badge">Higgsfield AI &middot; Fashion Reels &middot; 4+ Clips</span>
-    </div>
-
-    <div class="video-grid">
-      <button class="video-card video-card--red" data-video="assets/videos/clip1.mp4" data-title="Cinematic Ad Concept">
-        <img src="assets/videos/poster1.jpg" alt="" loading="lazy">
-        <span class="video-play"><i class="fas fa-play"></i></span>
-        <span class="video-caption"><strong>Cinematic Ad Concept</strong><em>Higgsfield Motion</em></span>
-      </button>
-      <button class="video-card video-card--purple" data-video="assets/videos/clip2.mp4" data-title="Fashion Reel Production">
-        <img src="assets/videos/poster2.jpg" alt="" loading="lazy">
-        <span class="video-play"><i class="fas fa-play"></i></span>
-        <span class="video-caption"><strong>Fashion Reel Production</strong><em>Visual Shorts</em></span>
-      </button>
-      <button class="video-card video-card--teal" data-video="assets/videos/clip3.mp4" data-title="AI Promo Campaign">
-        <img src="assets/videos/poster3.jpg" alt="" loading="lazy">
-        <span class="video-play"><i class="fas fa-play"></i></span>
-        <span class="video-caption"><strong>AI Promo Campaign</strong><em>Generative Audio &amp; Cuts</em></span>
-      </button>
-      <button class="video-card video-card--amber" data-video="assets/videos/clip4.mp4" data-title="Brand Film Concept">
-        <img src="assets/videos/poster4.jpg" alt="" loading="lazy">
-        <span class="video-play"><i class="fas fa-play"></i></span>
-        <span class="video-caption"><strong>Brand Film Concept</strong><em>Cinematic Direction</em></span>
-      </button>
+<!-- ============ WORK WORLD ============ -->
+<section class="work" id="work" aria-labelledby="workTitle">
+  <div class="world" id="world" tabindex="0" aria-label="Project map. Drag, scroll or use arrow keys to move. Press Enter on a project to open it.">
+    <div class="world-plane" id="worldPlane">
+      <svg class="world-paths" id="worldPaths" aria-hidden="true"></svg>
+      <!-- nodes injected by script.js -->
     </div>
   </div>
+
+  <div class="world-hud">
+    <div class="world-head">
+      <p class="eyebrow">The work · 2023 — now</p>
+      <h2 class="world-title" id="workTitle">Wander the map.<br><em>Open anything.</em></h2>
+    </div>
+    <div class="world-controls">
+      <button class="btn btn--solid btn--sm" id="worldFull">Enter full screen</button>
+      <button class="btn btn--ghost btn--sm" id="worldList">List view</button>
+    </div>
+    <div class="minimap" id="minimap" aria-hidden="true"><span class="minimap-view" id="minimapView"></span></div>
+    <p class="world-hint" id="worldHint"><span>Drag</span> or <span>scroll</span> to wander · <span>click</span> a project to step inside</p>
+  </div>
+
+  <ol class="work-list" id="workList" hidden></ol>
 </section>
 
-<!-- ======================= CONTACT ======================= -->
-<section class="section" id="contact">
-  <div class="contact-grid">
-    <div class="contact-left reveal">
-      <h3 class="mini-heading">Contact Me</h3>
-      <div class="contact-avatar">
-        <svg viewBox="0 0 160 160" aria-hidden="true">
-          <circle cx="80" cy="80" r="78" fill="#12283a"/>
-          <path d="M28 150c0-34 24-58 52-58s52 24 52 58" fill="#0b1c2a"/>
-          <circle cx="80" cy="70" r="38" fill="#f2c49b"/>
-          <path d="M46 62c0-28 16-46 34-46s34 18 34 46c0-6-5-11-8-11-3-11-13-18-26-18s-23 7-26 18c-3 0-8 5-8 11z" fill="#101820"/>
-          <rect x="52" y="66" width="26" height="15" rx="7" fill="#0d1f2b" stroke="#22e5e5" stroke-width="2.4"/>
-          <rect x="82" y="66" width="26" height="15" rx="7" fill="#0d1f2b" stroke="#22e5e5" stroke-width="2.4"/>
-          <line x1="78" y1="72" x2="82" y2="72" stroke="#22e5e5" stroke-width="2.4"/>
-        </svg>
-      </div>
-      <p class="contact-name">Rafi Ullah</p>
-      <p class="contact-loc accent-cyan">Islamabad, Pakistan</p>
-      <p class="contact-avail">Available Remote / Hybrid</p>
-
-      <div class="contact-links">
-        <a class="contact-row" href="mailto:rafiullahh2005@gmail.com">
-          <span class="contact-icon contact-icon--cyan"><i class="fas fa-envelope"></i></span>
-          rafiullahh2005@gmail.com
-        </a>
-        <a class="contact-row" href="https://github.com/rafiullah39" target="_blank" rel="noopener">
-          <span class="contact-icon"><i class="fab fa-github"></i></span>
-          github.com/rafiullah39
-        </a>
-        <a class="contact-row" href="https://linkedin.com/in/rafi-ullah39" target="_blank" rel="noopener">
-          <span class="contact-icon contact-icon--blue"><i class="fab fa-linkedin"></i></span>
-          linkedin.com/in/rafi-ullah39
-        </a>
-        <a class="contact-row" href="https://instagram.com/rafi__39" target="_blank" rel="noopener">
-          <span class="contact-icon contact-icon--pink"><i class="fab fa-instagram"></i></span>
-          @rafi__39
-        </a>
-      </div>
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 class="contact-title">Got an app that needs <em>building</em>?</h2>
+      <p class="contact-lede">Flutter builds, Blazor dashboards, or an AI promo cut. Remote or hybrid from Islamabad. I reply within a day.</p>
+      <ul class="contact-links">
+        <li><a href="mailto:rafiullahh2005@gmail.com">rafiullahh2005@gmail.com</a></li>
+        <li><a href="https://github.com/rafiullah39" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://linkedin.com/in/rafi-ullah39" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://instagram.com/rafi__39" target="_blank" rel="noopener">Instagram ↗</a></li>
+      </ul>
     </div>
-
-    <div class="contact-right reveal">
-      <h2 class="big-heading">Thank You <span class="hero-year hero-year--inline">2025</span></h2>
-      <p class="projects-subtitle">Got a project, freelance Flutter build, or tech question? Drop a signal.</p>
-
-      <form class="contact-form" id="contactForm">
-        <div class="form-row">
-          <div class="form-field">
-            <label for="fName">Name</label>
-            <input type="text" id="fName" name="name" placeholder="Alex Mercer" required>
-          </div>
-          <div class="form-field">
-            <label for="fEmail">Email</label>
-            <input type="email" id="fEmail" name="email" placeholder="alex@domain.com" required>
-          </div>
-        </div>
-        <div class="form-field">
-          <label for="fMessage">Message / Project Brief</label>
-          <textarea id="fMessage" name="message" rows="4" placeholder="Let's build a cross-platform mobile app or integrate Gemini AI..." required></textarea>
-        </div>
-        <button type="submit" class="transmit-btn" id="transmitBtn">
-          <span>Transmit Message</span> <i class="fas fa-paper-plane"></i>
-        </button>
-        <p class="form-note" id="formNote">This opens your email client with the message pre-filled — no data is stored or sent anywhere else.</p>
-      </form>
-    </div>
+    <form class="form" id="contactForm">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>What are we building?<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn btn--solid" type="submit">Send the brief <span aria-hidden="true">→</span></button>
+      <p class="form-note">Opens your email app with the message filled in.</p>
+    </form>
   </div>
 </section>
+</main>
 
-<footer class="site-footer">
-  <span>&copy; 2026 Rafi Ullah &middot; Portfolio Edition 2025</span>
-  <span>Crafted in Swat &amp; Islamabad</span>
-  <button id="backToTop" class="top-link">Top <span class="hud-key">[Esc]</span> <i class="fas fa-arrow-up"></i></button>
+<footer class="footer wrap">
+  <span>© 2026 Rafi Ullah</span>
+  <span>Made by hand in Islamabad</span>
+  <a href="#top">Back to top ↑</a>
 </footer>
 
-<!-- ======================= VIDEO LIGHTBOX ======================= -->
-<div class="lightbox" id="lightbox">
-  <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
+<!-- ============ PROJECT STORY ============ -->
+<div class="story" id="story" role="dialog" aria-modal="true" aria-labelledby="storyTitle" hidden>
+  <div class="story-bar">
+    <button class="story-back" id="storyClose">← Back to the map <kbd>Esc</kbd></button>
+    <div class="story-progress"><span id="storyProgress"></span></div>
+    <span class="story-count" id="storyCount"></span>
+  </div>
+  <div class="story-scroll" id="storyScroll"></div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close video">×</button>
   <video id="lightboxVideo" controls playsinline></video>
 </div>
 
