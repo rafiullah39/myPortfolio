@@ -25,12 +25,14 @@ const PROJECTS = [
     desc: 'A polished olympiad and innovation portal for Air University: discover events, follow the programme, and move from the first visual impression into the details that make an event feel real.',
     features: ['Event discovery', 'Programme & details', 'Responsive mobile layout'],
     stack: ['React', 'TypeScript', 'Vite', 'Motion'],
-    shots: ['assets/airnaxis/home-current.png', 'assets/airnaxis/events-current.png', 'assets/airnaxis/mobile.png'] },
+    shots: ['assets/airnaxis/home-current.png', 'assets/airnaxis/events-current.png', 'assets/airnaxis/mobile.png'],
+    links: [['https://airnexus.pk/', 'Open website']] },
   { id: 'watch', name: 'RK Horology', full: 'RK Horology — Meridian', kind: 'Web · Editorial commerce', year: '2026 · Meridian collection', c: '#9fb4c8',
     desc: 'A restrained watch storefront that lets the campaign lead: scroll-linked storytelling, product quick views, a persistent local bag, and an honest checkout review that keeps the experience clear.',
     features: ['Scroll-linked storytelling', 'Product quick views', 'Persistent local bag'],
     stack: ['HTML', 'CSS', 'JavaScript', 'Local cart', 'PKR pricing'],
-    shots: ['assets/watch/meridian-slate.jpg', 'assets/watch/meridian-rose.jpg', 'assets/watch/meridian-cobalt.jpg'] },
+    shots: ['assets/watch/meridian-slate.jpg', 'assets/watch/meridian-rose.jpg', 'assets/watch/meridian-cobalt.jpg'],
+    links: [['https://rafiullah39.github.io/rk-horology-meridian-store/', 'Open website'], ['https://github.com/rafiullah39/rk-horology-meridian-store', 'Source repo']] },
   { id: 'daira', name: 'DAIRA', full: 'DAIRA — Smart Productivity', kind: 'Mobile · Flutter + AI', year: '2024 — Active', c: '#5b8cff',
     desc: 'A Flutter app that turns habits and daily tasks into quests. Firebase keeps progress in sync, while Gemini offers help along the way—even when a connection isn’t always available.',
     features: ['Offline-first cache', 'Gemini prompt co-pilot', 'Cross-platform iOS / Android'],
@@ -178,7 +180,7 @@ function storyHTML(i) {
   const p = PROJECTS[i], next = PROJECTS[(i + 1) % N];
   const gal = p.phones || (p.videos ? p.shots : (p.shots || []).slice(1));
   const galCls = p.phones ? 'is-phones' : '';
-  const links = (p.links || []).map(([u, t]) => `<a class="btn btn--ink" href="${u}" target="_blank" rel="noopener">${t} <span aria-hidden="true">↗</span></a>`).join('');
+  const links = (p.links || []).map(([u, t], k) => `<a class="btn ${k ? 'btn--line' : 'btn--ink'}" href="${u}" target="_blank" rel="noopener">${t} <span aria-hidden="true">↗</span></a>`).join('');
   const coverHTML = p.videos ? `<video src="${p.videos[0]}" poster="${p.shots[0]}" autoplay muted loop playsinline></video>` : cover(p);
   return `
   <div class="wrap">
