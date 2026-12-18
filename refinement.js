@@ -27,6 +27,7 @@ updateEntrances();
 
 document.querySelectorAll('.browser-screen-track').forEach((track, galleryIndex) => {
   track.id ||= `project-gallery-${galleryIndex}`;
+  if (track.closest('.project-road')) return;
   const images = [...track.querySelectorAll('img')];
   const galleryName = track.closest('[data-project-label]')?.dataset.projectLabel || 'Project';
   const controls = document.createElement('div');
